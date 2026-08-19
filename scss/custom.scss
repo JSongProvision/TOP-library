@@ -1,0 +1,33 @@
+// custom.scss
+
+// 1. Your overrides — set these BEFORE importing Bootstrap
+
+//grayscale
+$white: #F0EFEB;
+$gray-100: #E7E5DF;  // rgb(231, 229, 223)
+$gray-200: #D9D7CE;  // rgb(217, 215, 206)
+$gray-300: #C9C6BA;  // rgb(201, 198, 186)
+$gray-400: #B1AEA0;  // rgb(177, 174, 160)
+$gray-500: #938F80;  // rgb(147, 143, 128)
+$gray-600: #757266;  // rgb(117, 114, 102)
+$gray-700: #58564B;  // rgb(88, 86, 75)
+$gray-800: #3E3B32;  // rgb(62, 59, 50)
+$gray-900: #25241D;  // rgb(37, 36, 29
+$black: #11100D; // rgb(17, 16, 13)
+
+//colors
+$blue:    #D3E4F1;
+$purple:  #DBD2DB;
+$pink:    #ECD8DC;
+$orange:  #F0D8CC;
+$yellow:  #F6EBC8;
+$cyan:    #D3E4F1;
+
+//primary
+$primary: #CAD3C1;
+
+
+$font-family-base: "Libre Baskerville", serif;
+
+// 2. Now pull in Bootstrap, which will build itself using your variables above
+@import "../node_modules/bootstrap/scss/bootstrap.scss";
