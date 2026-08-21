@@ -23,4 +23,9 @@ form.addEventListener('submit',(event) => {
     const datePublished = document.querySelector("#date-published-input").value;
 
     addBookToLibrary(title,author,isbn13,datePublished);
+
+    form.reset();
+
+    const modalInstance = bootstrap.Modal.getInstance(document.querySelector('.book-form'));
+    modalInstance.hide();
 });
